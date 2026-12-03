@@ -2,6 +2,7 @@ class Kandu < Formula
   desc "Work with Kandu boards, cards and pages from the terminal"
   homepage "https://github.com/kanduhq/cli"
   version "0.1.0"
+  license "MIT"
 
   on_macos do
     on_arm do
